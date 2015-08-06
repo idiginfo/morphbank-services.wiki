@@ -7,7 +7,7 @@ There are two ways of uploading Excel and XML files to Morphbank: <br/>
 == Configure the webservices ==
 This documentation assumes administrators can deploy a tomcat .war file. If not, you can find authoritative step-by-step procedure [http://tomcat.apache.org/tomcat-6.0-doc/deployer-howto.html here].<br/>
 Otherwise, an easy way to deploy a war file is also to go the homepage of your tomcat installation and install the manager webapps. The manager allows the selection of a .war file from the local machine.<br/>
-The .war file can be downloaded [http://sourceforge.net/projects/biodivimage/files/mbd.war/download here].<br/>
+The .war file can be downloaded [https://github.com/idiginfo/morphbank-services/blob/master/files/mbd.war here].<br/>
 Once the .war file has been deployed you will need to modify 6 files:
 # web.xml
 # persistence.xml
@@ -165,7 +165,7 @@ It contains login and mapping information for each server (for instance address 
 To provide a more convenient way of automating the conversion of spreadsheets and population of the database, 4 tools are available through the command line.<br/>
 <br/>
 '''Installation'''<br/>
-Download the program [http://sourceforge.net/projects/biodivimage/files/morphbanktools.zip/download here].<br/>
+Download the program [https://github.com/idiginfo/morphbank-services/blob/master/files/morphanktools.zip here].<br/>
 Edit loadData.properties and persistence.xml as described above. You can also copy the files from the tomcat webapp.
 Open the jar archive and replace persistence.xml in morphbanktools.jar located in META-INF/ with the modified version.<br/>
 <br/>

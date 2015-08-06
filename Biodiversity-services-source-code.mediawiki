@@ -1,9 +1,6 @@
-This page give some instructions to check out Morphbank web services projects from SVN.
+This page give some instructions to check out Morphbank web services projects from GitHub.
 <br/>
-The source code for the web services can be downloaded here:
-http://biodivimage.svn.sourceforge.net/viewvc/biodivimage/trunk/services/
-<br/>
-== SVN repository ==
+== Git repository ==
 There are 5 projects connected to each other<br/>
 '''MorphbankCore''' : declaration of mapped objects to and from the database <br/>
 '''MorphbankRdfCore''': rdf objects<br/>
@@ -22,10 +19,10 @@ Each project needs <span style="color:#A52A2A"> related projects </span> and <sp
 <br/>
 
 == User librairies ==
-The list of user libraries is available [https://sourceforge.net/projects/biodivimage/files/mb.userlibraries here]<br/>
+The list of user libraries is available [https://github.com/idiginfo/morphbank-services/blob/master/files/mb.userlibraries here]<br/>
 <br/>
 == Export and install in Tomcat ==
-This part assumes you already have configured the webapp properly. Otherwise please follow [https://github.com/idiginfo/morphbank3/wiki/Biodiversity-services-install#configure-the-webservices these directions] first.
+This part assumes you already have configured the webapp properly. Otherwise please follow [https://github.com/idiginfo/morphbank-services/wiki/Biodiversity-services-install#configure-the-webservices these directions] first.
 Use MorphbankSvc3.mbweb3.jardesc to export the project to mbweb3.jar<br/>
 Copy mbweb3.jar to your webapp. Restart Tomcat.<br/>
 Example if mbweb3.jar is in Documents:<br/>
